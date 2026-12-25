@@ -100,6 +100,15 @@ Explore all **20 structured JSON prompts** in [`prompts/video-prompts-2026.json`
 | All-around value + audio | **HappyWan** | 8 / 15 / 31 cr/s | $0.18–$0.21 (2s) | [HappyWan](https://aivd.ai/models/happywan?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates) |
 | Flagship 4K + native audio | **Seedance 2.6** | 44 / 109 / 174 cr/s | $1.95–$2.30 (4s) | [Seedance 2.6](https://aivd.ai/models/seedance-2-6?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates) |
 
+### Deep-Dive Prompt & Cost Guides (Dec 2026)
+
+- [Seedance 2.6 Prompt Guide & Camera Templates](https://aivd.ai/blog/seedance-2-6-prompt-guide-and-camera-templates?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates)
+- [Kling 4.5 Prompt Guide & 45-Second Multi-Beat Workflow](https://aivd.ai/blog/kling-4-5-prompt-guide-45-second-workflow?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates)
+- [Kling 4.5 vs Veo 3.1 & Veo 3.1 Lite Cost Per Second](https://aivd.ai/blog/kling-4-5-vs-veo-3-1-cost-quality?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates)
+- [Seedance 2.6 vs Veo 3.1 Native Audio & 4K Pricing](https://aivd.ai/blog/seedance-2-6-vs-veo-3-1-audio-pricing?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates)
+- [Kling 4.5 vs Wan 3.0 1080p Comparison](https://aivd.ai/blog/kling-4-5-vs-wan-3-0-pricing-comparison?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates)
+- [Interactive Free AI Video Cost Calculator](https://aivd.ai/video-cost-calculator?utm_source=github&utm_medium=referral&utm_campaign=ai_video_prompt_templates)
+
 ## License
 
 MIT License — copy, remix, and use in commercial video pipelines freely.
