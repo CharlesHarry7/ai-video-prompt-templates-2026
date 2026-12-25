@@ -1,0 +1,107 @@
+{
+  "version": "2026-12-25",
+  "source": "https://aivd.ai/prompts",
+  "calculator": "https://aivd.ai/video-cost-calculator",
+  "templates": [
+    {
+      "id": "ecom-coldbrew-pour",
+      "category": "ecommerce",
+      "recommended_models": ["seedance-2-6", "veo-3-1-lite"],
+      "aspect_ratio": "9:16",
+      "duration_sec": 5,
+      "camera": "Macro 85mm locked tripod",
+      "prompt": "Macro 85mm locked tripod shot of a frosted amber glass bottle on wet black slate. Golden cold-brew coffee pours slowly over clear square ice cubes, condensation droplets rolling down glass, crisp studio rim light.",
+      "audio": "glass clink, crisp fizzing pour, quiet studio ambience"
+    },
+    {
+      "id": "ecom-skincare-dropper",
+      "category": "ecommerce",
+      "recommended_models": ["kling-4-5", "happywan"],
+      "aspect_ratio": "9:16",
+      "duration_sec": 5,
+      "camera": "Slow 15-degree orbital dolly",
+      "prompt": "Slow 15-degree orbital dolly around a frosted glass dropper bottle resting on pale travertine stone. Morning sunlight casts caustic water ripples across the wall; a single translucent serum drop glides smoothly down the bottle shoulder.",
+      "audio": "soft studio ambience, delicate glass tap"
+    },
+    {
+      "id": "ecom-sneaker-splash",
+      "category": "ecommerce",
+      "recommended_models": ["kling-4-5"],
+      "aspect_ratio": "16:9",
+      "duration_sec": 5,
+      "camera": "Low-angle 24mm push-in",
+      "prompt": "Low-angle 24mm push-in shot on wet concrete street at dusk. A futuristic white-and-lime running shoe lands firmly into a shallow puddle, sending a crisp slow-motion radial water splash illuminated by cool cyan streetlights.",
+      "audio": "sharp water splash impact"
+    },
+    {
+      "id": "ugc-skincare-hook-01",
+      "category": "ugc",
+      "recommended_models": ["veo-3-1-lite", "seedance-2-6", "happywan"],
+      "aspect_ratio": "9:16",
+      "duration_sec": 5,
+      "camera": "28mm natural handheld selfie",
+      "prompt": "Woman in her late 20s in a bright sunlit bathroom mirror reflection, holding a minimalist glass serum bottle toward lens with enthusiastic raised eyebrows, then applying two drops cleanly onto cheek with natural smile. Realistic skin texture.",
+      "audio": "quiet bright room tone, subtle dropper click, dialogue: 'Okay, this five-second glow actually shocked me.'"
+    },
+    {
+      "id": "ugc-tokyo-matcha",
+      "category": "native-audio",
+      "recommended_models": ["seedance-2-6", "veo-3-1"],
+      "aspect_ratio": "16:9",
+      "duration_sec": 5,
+      "camera": "Medium close-up handheld 35mm",
+      "prompt": "Cozy rain-streaked Tokyo cafe at night. A young woman in an oversized cream sweater lifts a steaming ceramic matcha cup, looks toward camera with a relaxed smile, and speaks naturally. Warm tungsten key light, soft bokeh streetlights outside.",
+      "audio": "gentle rain tapping glass, ceramic saucer clink, dialogue: 'Wait until you taste the roasted foam.'"
+    },
+    {
+      "id": "anime-isekai-portal",
+      "category": "anime",
+      "recommended_models": ["kling-4-5", "vidu-q4"],
+      "aspect_ratio": "16:9",
+      "duration_sec": 6,
+      "camera": "Wide dramatic crane up",
+      "prompt": "2D cel-shaded anime keyframe animation. A hooded traveler steps out of a swirling indigo rune ring onto a cliff overlooking floating emerald islands and waterfalls, cloak billowing sharply in high-altitude wind, golden sunbeams.",
+      "audio": "arcane wind whoosh, distant waterfall roar"
+    },
+    {
+      "id": "cinema-osaka-steadicam-15s",
+      "category": "long-take",
+      "recommended_models": ["kling-4-5", "happywan"],
+      "aspect_ratio": "16:9",
+      "duration_sec": 15,
+      "camera": "Continuous 15s Steadicam arc",
+      "prompt": "Continuous 15-second Steadicam tracking shot starting behind a lone cyclist riding down an empty neon-lit Osaka alley after rain, smoothly arcing around to a front three-quarter profile as paper lanterns sway overhead, then tilting upward to reveal a glowing monorail.",
+      "audio": "wet bicycle tires on asphalt, distant monorail hum"
+    },
+    {
+      "id": "effect-bullet-time-warehouse",
+      "category": "effects",
+      "recommended_models": ["kling-4-5"],
+      "aspect_ratio": "16:9",
+      "duration_sec": 5,
+      "camera": "180-degree high-speed orbital sweep",
+      "prompt": "High-speed 180-degree orbital camera sweep around a ballet dancer frozen mid-leap in an empty sunlit warehouse, suspended chalk dust particles glittering in volumetric light shafts.",
+      "audio": "deep cinematic sub-bass swell"
+    },
+    {
+      "id": "effect-hotel-lobby-dolly",
+      "category": "effects",
+      "recommended_models": ["seedance-2-6", "wan-3-0"],
+      "aspect_ratio": "16:9",
+      "duration_sec": 5,
+      "camera": "Symmetrical 24mm slow forward dolly",
+      "prompt": "Symmetrical 24mm slow forward dolly down a grand art-deco marble hotel lobby at twilight. Warm brass chandeliers glow softly over polished terrazzo floors as a bellhop pushes a vintage brass luggage cart across the frame.",
+      "audio": "soft footsteps on marble, faint lobby jazz"
+    },
+    {
+      "id": "budget-wan3-matcha-swirl",
+      "category": "budget-audio",
+      "recommended_models": ["wan-3-0", "veo-3-1-lite"],
+      "aspect_ratio": "9:16",
+      "duration_sec": 4,
+      "camera": "Overhead 35mm macro",
+      "prompt": "Overhead 35mm shot of vibrant ceremonial emerald matcha pouring from a bamboo spout into iced oat milk, creating dramatic marbled green-and-ivory swirls in a clear tumbler.",
+      "audio": "crisp liquid pour and gentle ice shift"
+    }
+  ]
+}
